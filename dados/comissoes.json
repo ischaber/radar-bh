@@ -1,11 +1,11 @@
 {
  "fonte": "https://www.cmbh.mg.gov.br/vereadores/<vereador>/comissoes",
- "coletadoEm": "2026-11-30T19:04:16.548Z",
+ "coletadoEm": "2026-12-02T02:19:43.277Z",
  "vereadores": [
   {
    "slug": "arruda",
    "nome": "Arruda",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -22,7 +22,7 @@
   {
    "slug": "braulio-lara",
    "nome": "Braulio Lara",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -35,11 +35,6 @@
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/mobilidade-urbana-ind%C3%BAstria-com%C3%A9rcio-e-servi%C3%A7os"
     },
     {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Suplente",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
-    },
-    {
      "comissao": "Comissão Especial de Estudo - Requerimento 286/2026 - Emendas Impositivas",
      "cargo": "Presidente",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f769d246df5019d8c20ab6422c1"
@@ -49,7 +44,7 @@
   {
    "slug": "bruno-miranda",
    "nome": "Bruno Miranda",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -71,7 +66,7 @@
   {
    "slug": "cláudio-do-mundo-novo",
    "nome": "Cláudio do Mundo Novo",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -82,18 +77,13 @@
      "comissao": "Comissão de Administração Pública e Segurança Pública",
      "cargo": "Membro Efetivo",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/administra%C3%A7%C3%A3o-p%C3%BAblica-e-seguran%C3%A7a-p%C3%BAblica"
-    },
-    {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Suplente",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
     }
    ]
   },
   {
    "slug": "cleiton-xavier",
    "nome": "Cleiton Xavier",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
@@ -110,7 +100,7 @@
   {
    "slug": "diego-sanches",
    "nome": "Diego Sanches",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Educação, Ciência, Tecnologia, Cultura, Desporto, Lazer e Turismo",
@@ -127,7 +117,7 @@
   {
    "slug": "dr-bruno-pedralva",
    "nome": "Dr. Bruno Pedralva",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -144,7 +134,7 @@
   {
    "slug": "dra-michelly-siqueira",
    "nome": "Dra. Michelly Siqueira",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -171,7 +161,7 @@
   {
    "slug": "edmar-branco-0",
    "nome": "Edmar Branco",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -188,7 +178,7 @@
   {
    "slug": "fernanda-pereira-altoé",
    "nome": "Fernanda Pereira Altoé",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -206,11 +196,6 @@
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/or%C3%A7amento-e-finan%C3%A7as-p%C3%BAblicas"
     },
     {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Presidente",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
-    },
-    {
      "comissao": "Comissão Especial de Estudo - Requerimento 186/2025 - Gastronomia, Moda e Turismo em BH",
      "cargo": "Relator",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f769850743701985b5a8d191474"
@@ -225,7 +210,7 @@
   {
    "slug": "flávia-borja",
    "nome": "Flávia Borja",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -252,7 +237,7 @@
   {
    "slug": "helinho-da-farmácia",
    "nome": "Helinho da Farmácia",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -265,11 +250,6 @@
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/direitos-humanos-habita%C3%A7%C3%A3o-igualdade-racial-e-defesa-do-consumidor"
     },
     {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Suplente",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
-    },
-    {
      "comissao": "Comissão Especial de Estudo - Requerimento 286/2026 - Emendas Impositivas",
      "cargo": "Membro Efetivo",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f769d246df5019d8c20ab6422c1"
@@ -279,7 +259,7 @@
   {
    "slug": "helton-junior",
    "nome": "Helton Junior",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
@@ -292,11 +272,6 @@
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/administra%C3%A7%C3%A3o-p%C3%BAblica-e-seguran%C3%A7a-p%C3%BAblica"
     },
     {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Efetivo",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
-    },
-    {
      "comissao": "Comissão Especial de Estudo - Requerimento 186/2025 - Gastronomia, Moda e Turismo em BH",
      "cargo": "Membro Suplente",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f769850743701985b5a8d191474"
@@ -306,7 +281,7 @@
   {
    "slug": "irlan-melo",
    "nome": "Irlan Melo",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Educação, Ciência, Tecnologia, Cultura, Desporto, Lazer e Turismo",
@@ -323,7 +298,7 @@
   {
    "slug": "iza-lourença",
    "nome": "Iza Lourença",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -345,7 +320,7 @@
   {
    "slug": "janaina-cardoso",
    "nome": "Janaina Cardoso",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -372,7 +347,7 @@
   {
    "slug": "josé-ferreira",
    "nome": "José Ferreira",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -399,7 +374,7 @@
   {
    "slug": "juhlia-santos",
    "nome": "Juhlia Santos",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -426,7 +401,7 @@
   {
    "slug": "juninho-los-hermanos",
    "nome": "Juninho Los Hermanos",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
@@ -448,7 +423,7 @@
   {
    "slug": "loíde-gonçalves",
    "nome": "Loíde Gonçalves",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
@@ -470,7 +445,7 @@
   {
    "slug": "luiza-dulci",
    "nome": "Luiza Dulci",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -486,18 +461,13 @@
      "comissao": "Comissão de Orçamento e Finanças Públicas",
      "cargo": "Membro Suplente",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/or%C3%A7amento-e-finan%C3%A7as-p%C3%BAblicas"
-    },
-    {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Suplente",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
     }
    ]
   },
   {
    "slug": "maninho-félix",
    "nome": "Maninho Félix",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -519,7 +489,7 @@
   {
    "slug": "marilda-portela",
    "nome": "Marilda Portela",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Educação, Ciência, Tecnologia, Cultura, Desporto, Lazer e Turismo",
@@ -541,7 +511,7 @@
   {
    "slug": "neném-da-farmácia",
    "nome": "Neném da Farmácia",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -558,7 +528,7 @@
   {
    "slug": "osvaldo-lopes-0",
    "nome": "Osvaldo Lopes",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -575,7 +545,7 @@
   {
    "slug": "pablo-almeida",
    "nome": "Pablo Almeida",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
@@ -586,18 +556,13 @@
      "comissao": "Comissão de Orçamento e Finanças Públicas",
      "cargo": "Membro Suplente",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/or%C3%A7amento-e-finan%C3%A7as-p%C3%BAblicas"
-    },
-    {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Efetivo",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
     }
    ]
   },
   {
    "slug": "pedro-patrus",
    "nome": "Pedro Patrus",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -614,7 +579,7 @@
   {
    "slug": "pedro-rousseff",
    "nome": "Pedro Rousseff",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -625,24 +590,19 @@
      "comissao": "Comissão de Direitos Humanos, Habitação, Igualdade Racial e Defesa do Consumidor",
      "cargo": "Vice-Presidente",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/direitos-humanos-habita%C3%A7%C3%A3o-igualdade-racial-e-defesa-do-consumidor"
-    },
-    {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Relator",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
     }
    ]
   },
   {
    "slug": "professor-juliano-lopes",
    "nome": "Professor Juliano Lopes",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": []
   },
   {
    "slug": "professora-marli",
    "nome": "Professora Marli",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -669,7 +629,7 @@
   {
    "slug": "professora-nara",
    "nome": "Professora Nara",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Direitos Humanos, Habitação, Igualdade Racial e Defesa do Consumidor",
@@ -691,7 +651,7 @@
   {
    "slug": "reinaldinho-0",
    "nome": "Reinaldinho",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -708,7 +668,7 @@
   {
    "slug": "rubão-0",
    "nome": "Rubão",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -725,7 +685,7 @@
   {
    "slug": "rudson-paixão",
    "nome": "Rudson Paixão",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Saúde e Saneamento",
@@ -736,18 +696,13 @@
      "comissao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
      "cargo": "Vice-Presidente",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/mobilidade-urbana-ind%C3%BAstria-com%C3%A9rcio-e-servi%C3%A7os"
-    },
-    {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Efetivo",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
     }
    ]
   },
   {
    "slug": "sargento-jalyson",
    "nome": "Sargento Jalyson",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Educação, Ciência, Tecnologia, Cultura, Desporto, Lazer e Turismo",
@@ -764,7 +719,7 @@
   {
    "slug": "tileléo",
    "nome": "Tileléo",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -786,7 +741,7 @@
   {
    "slug": "trópia",
    "nome": "Trópia",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
@@ -808,7 +763,7 @@
   {
    "slug": "uner-augusto-0",
    "nome": "Uner Augusto",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Legislação e Justiça",
@@ -825,7 +780,7 @@
   {
    "slug": "vile-santos",
    "nome": "Vile Santos",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -842,7 +797,7 @@
   {
    "slug": "wagner-ferreira",
    "nome": "Wagner Ferreira",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",
@@ -855,11 +810,6 @@
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/administra%C3%A7%C3%A3o-p%C3%BAblica-e-seguran%C3%A7a-p%C3%BAblica"
     },
     {
-     "comissao": "Comissão Especial de Estudo - Requerimento 16/2025 - Contratos de ônibus",
-     "cargo": "Membro Suplente",
-     "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f7694f97f4a0194ffd9707213f7"
-    },
-    {
      "comissao": "Comissão Especial de Estudo - Requerimento 186/2025 - Gastronomia, Moda e Turismo em BH",
      "cargo": "Membro Suplente",
      "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/comissoes/temporarias/estudo/2c907f769850743701985b5a8d191474"
@@ -869,7 +819,7 @@
   {
    "slug": "wanderley-porto",
    "nome": "Wanderley Porto",
-   "coletadoEm": "2026-11-24T17:46:07.273Z",
+   "coletadoEm": "2026-12-02T02:19:43.277Z",
    "comissoes": [
     {
      "comissao": "Comissão de Meio Ambiente, Defesa dos Animais e Política Urbana",

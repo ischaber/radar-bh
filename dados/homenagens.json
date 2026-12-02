@@ -1,8 +1,29 @@
 {
  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/homenagens",
  "observacao": "Homenagens entregues em reunião solene da Câmara (diplomas, títulos, medalhas), com a data da cerimônia. Não inclui moções de aplauso ou de pesar, que são outro tipo de proposição.",
- "coletadoEm": "2026-11-30T19:04:16.548Z",
+ "coletadoEm": "2026-12-02T02:19:43.277Z",
  "homenagens": [
+  {
+   "data": "2026-12-16",
+   "homenageado": "Benício Machado de Faria",
+   "horario": "19:00",
+   "vereador": "Neném da Farmácia",
+   "tipo": "Título de Cidadania Honorária"
+  },
+  {
+   "data": "2026-12-15",
+   "homenageado": "Vinícius Martins de Paulo",
+   "horario": "19:00",
+   "vereador": "Pablo Almeida",
+   "tipo": "Diploma de Honra ao Mérito"
+  },
+  {
+   "data": "2026-12-14",
+   "homenageado": "Cheng Qu",
+   "horario": "19:00",
+   "vereador": "Pedro Rousseff",
+   "tipo": "Título de Cidadania Honorária"
+  },
   {
    "data": "2026-11-26",
    "homenageado": "Cândido Antônio de Souza Filho",
