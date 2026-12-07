@@ -3472,6 +3472,34 @@
     "Professor Juliano Lopes": "Presidência"
    },
    "evento": "PL 574/25 Artigos e Anexos"
+  },
+  "371/2025": {
+   "data": "2026-12-01",
+   "reuniao": "101ª Reunião Ordinária",
+   "quorum": "Maioria dos membros",
+   "resultado": "Aprovado o substitutivo nº 3. Prejudicados o projeto e os substitutivos nºs 1 e 2",
+   "totais": {
+    "Sim": 26,
+    "Não": 12
+   },
+   "transcritoEm": "2026-12-07",
+   "excecoes": {
+    "Braulio Lara": "Não",
+    "Cláudio do Mundo Novo": "Não",
+    "Fernanda Pereira Altoé": "Não",
+    "Flávia Borja": "Não",
+    "Irlan Melo": "Não",
+    "Marilda Portela": "Não",
+    "Pablo Almeida": "Não",
+    "Sargento Jalyson": "Não",
+    "Trópia": "Não",
+    "Uner Augusto": "Não",
+    "Vile Santos": "Não",
+    "Wanderley Porto": "Não",
+    "Helinho da Farmácia": "Não votou",
+    "José Ferreira": "Não votou"
+   },
+   "evento": "PL 371/25"
   }
  }
 }

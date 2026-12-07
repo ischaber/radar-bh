@@ -1623,6 +1623,27 @@
     "data": "03/06/2026"
    }
   },
+  "371/2025": {
+   "autoria": "Ver.(a) Iza Lourença; Ver.(a) Dr. Bruno Pedralva; Ver.(a) Edmar Branco; Ver.(a) Juhlia Santos; Ver.(a) Luiza Dulci; Ver.(a) Pedro Patrus; Ver.(a) Wagner Ferreira",
+   "ementa": "Institui o Programa Municipal de Combate ao Racismo Ambiental, altera a Lei Municipal nº 11.793, de 27 de dezembro de 2024, a Lei Municipal nº 11.708, de 21 de junho de 2024 e dá outras providências.",
+   "decisoes": [
+    [
+     "2c907f769e168db0019e18ae3760096b",
+     "aprovado em primeiro turno",
+     "11/05/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a233569ebb5655",
+     "aprovado o substitutivo nº 3. Prejudicados o projeto e os substitutivos nºs 1 e 2. Segundo turno",
+     "01/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a233569ebb5655",
+    "decisao": "aprovado o substitutivo nº 3. Prejudicados o projeto e os substitutivos nºs 1 e 2. Segundo turno",
+    "data": "01/12/2026"
+   }
+  },
   "375/2025": {
    "autoria": "Ver.(a) Wanderley Porto",
    "ementa": "Altera a Lei nº 5.641/89 que \"Dispõe sobre os tributos cobrados pelo Município de Belo Horizonte e contém outras providências\".",

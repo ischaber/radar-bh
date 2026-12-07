@@ -1,6 +1,6 @@
 # Fichas de 2º turno para buscar
 
-193 projetos de lei votados em mais de uma reunião desde 19/03/2025. 189 já transcritos, 4 pendentes. Gerado em 18/11/2026.
+194 projetos de lei votados em mais de uma reunião desde 19/03/2025. 190 já transcritos, 4 pendentes. Gerado em 07/12/2026.
 
 ## Como fazer
 
