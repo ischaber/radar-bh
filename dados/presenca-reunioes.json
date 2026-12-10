@@ -1,7 +1,7 @@
 {
  "fonte": "https://www.cmbh.mg.gov.br/transparencia/vereadores/relatorio-individualizado-reuniao",
  "observacao": "Relatórios por reunião (XLSX) das reuniões posteriores ao último mês da tabela mensal. Provisório: ausências ainda podem ser justificadas até o 5º dia útil do mês seguinte. Códigos: P presente; F, AJ, LM, SR como na tabela mensal; AUS ausente sem tipo informado na planilha.",
- "coletadoEm": "2026-12-09T20:46:14.436Z",
+ "coletadoEm": "2026-12-10T22:30:40.591Z",
  "reunioes": [
   {
    "titulo": "91ª Reunião Ordinária - 03/11/2026",
@@ -257,7 +257,7 @@
      "presenteEm": 4
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "92ª Reunião Ordinária - 04/11/2026",
@@ -513,7 +513,7 @@
      "presenteEm": 1
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "93ª Reunião Ordinária - 05/11/2026",
@@ -757,7 +757,7 @@
      "presenteEm": 8
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "94ª Reunião Ordinária - 06/11/2026",
@@ -1013,7 +1013,7 @@
      "presenteEm": 8
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "95ª Reunião Ordinária - 09/11/2026",
@@ -1269,7 +1269,7 @@
      "presenteEm": 7
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "96ª Reunião Ordinária - 10/11/2026",
@@ -1525,7 +1525,7 @@
      "presenteEm": 5
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "97ª Reunião Ordinária - 11/11/2026",
@@ -1781,7 +1781,7 @@
      "presenteEm": 6
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "98ª Reunião Ordinária - 12/11/2026",
@@ -2037,7 +2037,7 @@
      "presenteEm": 10
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "99ª Reunião Ordinária - 13/11/2026",
@@ -2293,7 +2293,7 @@
      "presenteEm": 7
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "100ª Reunião Ordinária - 16/11/2026",
@@ -2549,7 +2549,7 @@
      "presenteEm": 3
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "101ª Reunião Ordinária - 01/12/2026",
@@ -2805,7 +2805,7 @@
      "presenteEm": 4
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   },
   {
    "titulo": "102ª Reunião Ordinária - 02/12/2026",
@@ -3061,7 +3061,519 @@
      "presenteEm": 7
     }
    ],
-   "coletadoEm": "2026-12-09T20:46:14.436Z"
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
+  },
+  {
+   "titulo": "103ª Reunião Ordinária - 03/12/2026",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/presenca_plenario/[user-last-login-yyyy]/[user-last-login-m]/103a_reuniao_ordinaria_-_03-12-2026.xlsx",
+   "ano": 2026,
+   "mes": 12,
+   "dia": 3,
+   "vereadores": [
+    {
+     "nome": "Arruda",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Braulio Lara",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Bruno Miranda",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Cláudio do Mundo Novo",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Cleiton Xavier",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Diego Sanches",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Dr. Bruno Pedralva",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Dra. Michelly Siqueira",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Edmar Branco",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Fernanda Pereira Altoé",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Flávia Borja",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Helinho da Farmácia",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Helton Junior",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Irlan Melo",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Iza Lourença",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Janaina Cardoso",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "José Ferreira",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Juhlia Santos",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Juninho Los Hermanos",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Loíde Gonçalves",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Luiza Dulci",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Maninho Félix",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Marilda Portela",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Neném da Farmácia",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Osvaldo Lopes",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Pablo Almeida",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Pedro Patrus",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Pedro Rousseff",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Professor Juliano Lopes",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Professora Marli",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Professora Nara",
+     "codigo": "AUS",
+     "eventos": 6,
+     "presenteEm": 1
+    },
+    {
+     "nome": "Reinaldinho",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 0
+    },
+    {
+     "nome": "Rubão",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 0
+    },
+    {
+     "nome": "Rudson Paixão",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Sargento Jalyson",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Tileléo",
+     "codigo": "AUS",
+     "eventos": 6,
+     "presenteEm": 0
+    },
+    {
+     "nome": "Trópia",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Uner Augusto",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    },
+    {
+     "nome": "Vile",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Wagner Ferreira",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 5
+    },
+    {
+     "nome": "Wanderley Porto",
+     "codigo": "P",
+     "eventos": 6,
+     "presenteEm": 6
+    }
+   ],
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
+  },
+  {
+   "titulo": "104ª Reunião Ordinária - 04/12/2026",
+   "url": "https://www.cmbh.mg.gov.br/sites/default/files/presenca_plenario/[user-last-login-yyyy]/[user-last-login-m]/104a_reuniao_ordinaria_-_04-12-2026.xlsx",
+   "ano": 2026,
+   "mes": 12,
+   "dia": 4,
+   "vereadores": [
+    {
+     "nome": "Arruda",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Braulio Lara",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Bruno Miranda",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Cláudio do Mundo Novo",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Cleiton Xavier",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Diego Sanches",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Dr. Bruno Pedralva",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Dra. Michelly Siqueira",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Edmar Branco",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Fernanda Pereira Altoé",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Flávia Borja",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Helinho da Farmácia",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Helton Junior",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Irlan Melo",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Iza Lourença",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Janaina Cardoso",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "José Ferreira",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Juhlia Santos",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Juninho Los Hermanos",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Loíde Gonçalves",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Luiza Dulci",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Maninho Félix",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Marilda Portela",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Neném da Farmácia",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 3
+    },
+    {
+     "nome": "Osvaldo Lopes",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Pablo Almeida",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Pedro Patrus",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Pedro Rousseff",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Professor Juliano Lopes",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Professora Marli",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Professora Nara",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Reinaldinho",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 0
+    },
+    {
+     "nome": "Rubão",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 0
+    },
+    {
+     "nome": "Rudson Paixão",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Sargento Jalyson",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Tileléo",
+     "codigo": "AUS",
+     "eventos": 4,
+     "presenteEm": 0
+    },
+    {
+     "nome": "Trópia",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 3
+    },
+    {
+     "nome": "Uner Augusto",
+     "codigo": "F",
+     "eventos": 4,
+     "presenteEm": 0
+    },
+    {
+     "nome": "Vile",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Wagner Ferreira",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    },
+    {
+     "nome": "Wanderley Porto",
+     "codigo": "P",
+     "eventos": 4,
+     "presenteEm": 4
+    }
+   ],
+   "coletadoEm": "2026-12-10T22:30:40.591Z"
   }
  ]
 }
