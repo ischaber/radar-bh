@@ -1,8 +1,15 @@
 {
  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/homenagens",
  "observacao": "Homenagens entregues em reunião solene da Câmara (diplomas, títulos, medalhas), com a data da cerimônia. Não inclui moções de aplauso ou de pesar, que são outro tipo de proposição.",
- "coletadoEm": "2026-12-10T22:34:01.753Z",
+ "coletadoEm": "2026-12-11T23:23:43.081Z",
  "homenagens": [
+  {
+   "data": "2026-12-22",
+   "homenageado": "Dra. Eugênia Ribeiro Valadares",
+   "horario": "19:00",
+   "vereador": "Bráulio Lara",
+   "tipo": "Título de Cidadania Honorária"
+  },
   {
    "data": "2026-12-21",
    "homenageado": "Lidson Faria Potsch Magalhães",
