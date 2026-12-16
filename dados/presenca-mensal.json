@@ -1,7 +1,7 @@
 {
  "fonte": "https://www.cmbh.mg.gov.br/transparencia/vereadores/presenca-mensal-consolidada",
  "observacao": "Página oficial mostra apenas os dias em que houve reunião. Códigos: P presente, F falta, AJ ausência justificada, LM licença médica, SR licença sem remuneração.",
- "coletadoEm": "2026-12-15T01:26:42.850Z",
+ "coletadoEm": "2026-12-16T17:06:39.556Z",
  "meses": [
   {
    "ano": 2025,
@@ -38705,7 +38705,1950 @@
      ]
     }
    ],
-   "coletadoEm": "2026-12-15T01:26:42.850Z"
+   "coletadoEm": "2026-12-16T17:06:39.556Z"
+  },
+  {
+   "ano": 2026,
+   "mes": 11,
+   "titulo": "Presença Mensal Consolidada dos Vereadores às Reuniões - Novembro de 2026",
+   "vereadores": [
+    {
+     "nome": "Arruda",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Braulio Lara",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Bruno Miranda",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Cláudio do Mundo Novo",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Cleiton Xavier",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "F"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Diego Sanches",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Dr. Bruno Pedralva",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Dra. Michelly Siqueira",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "AJ"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "F"
+      },
+      {
+       "dia": 16,
+       "codigo": "F"
+      }
+     ]
+    },
+    {
+     "nome": "Edmar Branco",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Fernanda Pereira Altoé",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Flávia Borja",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Helinho da Farmácia",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Helton Junior",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Irlan Melo",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Iza Lourença",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Janaina Cardoso",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "José Ferreira",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Juhlia Santos",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Juninho Los Hermanos",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Leonardo Ângelo",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "MC"
+      },
+      {
+       "dia": 9,
+       "codigo": "MC"
+      },
+      {
+       "dia": 10,
+       "codigo": "MC"
+      },
+      {
+       "dia": 11,
+       "codigo": "MC"
+      },
+      {
+       "dia": 12,
+       "codigo": "MC"
+      },
+      {
+       "dia": 13,
+       "codigo": "MC"
+      },
+      {
+       "dia": 16,
+       "codigo": "MC"
+      }
+     ]
+    },
+    {
+     "nome": "Loíde Gonçalves",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Lucas Ganem",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "MC"
+      },
+      {
+       "dia": 9,
+       "codigo": "MC"
+      },
+      {
+       "dia": 10,
+       "codigo": "MC"
+      },
+      {
+       "dia": 11,
+       "codigo": "MC"
+      },
+      {
+       "dia": 12,
+       "codigo": "MC"
+      },
+      {
+       "dia": 13,
+       "codigo": "MC"
+      },
+      {
+       "dia": 16,
+       "codigo": "MC"
+      }
+     ]
+    },
+    {
+     "nome": "Luiza Dulci",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Maninho Félix",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Marilda Portela",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Neném da Farmácia",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Osvaldo Lopes",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Pablo Almeida",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Pedro Patrus",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Pedro Rousseff",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Professor Juliano Lopes",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Professora Marli",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Professora Nara",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "LM"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "LM"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Reinaldinho",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "SPL LA"
+      },
+      {
+       "dia": 4,
+       "codigo": "SPL LA"
+      },
+      {
+       "dia": 5,
+       "codigo": "SPL LA"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Rubão",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "SPL LG"
+      },
+      {
+       "dia": 4,
+       "codigo": "SPL LG"
+      },
+      {
+       "dia": 5,
+       "codigo": "SPL LG"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Rudson Paixão",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Sargento Jalyson",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Tileléo",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Trópia",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Uner Augusto",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Vile Santos",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Wagner Ferreira",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    },
+    {
+     "nome": "Wanderley Porto",
+     "dias": [
+      {
+       "dia": 3,
+       "codigo": "P"
+      },
+      {
+       "dia": 4,
+       "codigo": "P"
+      },
+      {
+       "dia": 5,
+       "codigo": "P"
+      },
+      {
+       "dia": 6,
+       "codigo": "P"
+      },
+      {
+       "dia": 9,
+       "codigo": "P"
+      },
+      {
+       "dia": 10,
+       "codigo": "P"
+      },
+      {
+       "dia": 11,
+       "codigo": "P"
+      },
+      {
+       "dia": 12,
+       "codigo": "P"
+      },
+      {
+       "dia": 13,
+       "codigo": "P"
+      },
+      {
+       "dia": 16,
+       "codigo": "P"
+      }
+     ]
+    }
+   ],
+   "coletadoEm": "2026-12-16T17:06:39.556Z"
   }
  ]
 }
