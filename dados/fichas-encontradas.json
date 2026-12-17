@@ -74,6 +74,48 @@
     "data": "04/03/2026"
    }
   },
+  "109/2025": {
+   "autoria": "Ver.(a) Neném da Farmácia",
+   "ementa": "\"Programa de Limpeza Urbana e Responsabilidade Compartilhada em Belo Horizonte\"",
+   "decisoes": [
+    [
+     "2c907f769c51422e019cd42e4a3e11da",
+     "aprovado em primeiro turno",
+     "09/03/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a23dc145d96baa",
+     "aprovada a subemenda nº 1 ao substitutivo n° 3. Prejudicados o projeto e as demais emendas. Segundo turno",
+     "03/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a23dc145d96baa",
+    "decisao": "aprovada a subemenda nº 1 ao substitutivo n° 3. Prejudicados o projeto e as demais emendas. Segundo turno",
+    "data": "03/12/2026"
+   }
+  },
+  "11/2025": {
+   "autoria": "Ver.(a) Pablo Almeida; Ver.(a) Sargento Jalyson; Ver.(a) Uner Augusto; Ver.(a) Vile Santos",
+   "ementa": "Dispõe sobre a proibição da presença de crianças em eventos: culturais, carnavalescos, artísticos ou paradas LGBTQIAPN+ e afins no município de Belo Horizonte/MG que apresentem exposição de nudez ou conteúdo inapropriado para menores de idade.",
+   "decisoes": [
+    [
+     "2c907f769bbcccb3019c257e71902d7e",
+     "aprovado em primeiro turno",
+     "03/02/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a2765f84a61015",
+     "aprovado o substitutivo nº 1 na parte não destacada e na parte destacada. Prejudicados o projeto e as demais emendas.. Segundo turno",
+     "14/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a2765f84a61015",
+    "decisao": "aprovado o substitutivo nº 1 na parte não destacada e na parte destacada. Prejudicados o projeto e as demais emendas.. Segundo turno",
+    "data": "14/12/2026"
+   }
+  },
   "112/2025": {
    "autoria": "Ver.(a) Arruda",
    "ementa": "Dispõe sobre a implementação do projeto \"Porteiro amigo do Idoso\" no âmbito dos condomínios da cidade de Belo Horizonte.",
@@ -1051,6 +1093,27 @@
     "data": "01/09/2026"
    }
   },
+  "267/2025": {
+   "autoria": "Ver.(a) Iza Lourença; Ver.(a) Cida Falabella; Ver.(a) Juhlia Santos; Ver.(a) Luiza Dulci",
+   "ementa": "Fica instituída a Campanha Municipal \"Todas elas vão saber\" para ampliação do acesso à informação sobre os direitos das mulheres expostas à violência doméstica.",
+   "decisoes": [
+    [
+     "2c907f769c51422e019cd97613221eb6",
+     "aprovado em primeiro turno",
+     "10/03/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a2429a1d2473d8",
+     "Aprovado o substitutivo nº 1. Prejudicado o projeto. Segundo turno",
+     "04/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a2429a1d2473d8",
+    "decisao": "Aprovado o substitutivo nº 1. Prejudicado o projeto. Segundo turno",
+    "data": "04/12/2026"
+   }
+  },
   "270/2025": {
    "autoria": "Ver.(a) Sargento Jalyson",
    "ementa": "Declara como patrimônio cultural de natureza imaterial do município de Belo Horizonte o concurso \"Comida di Buteco\".",
@@ -1929,6 +1992,27 @@
     "data": "14/07/2026"
    }
   },
+  "414/2025": {
+   "autoria": "Ver.(a) Wanderley Porto; Ver.(a) Pablo Almeida",
+   "ementa": "Dispõe sobre a responsabilização financeira do agressor pelos custos decorrentes de atendimento médico prestado pelo Sistema Único de Saúde (SUS) às vítimas de violência doméstica no Município de Belo Horizonte.",
+   "decisoes": [
+    [
+     "2c907f769d246df5019d73cc18c304f6",
+     "aprovado em primeiro turno",
+     "09/04/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a27b5473a018a0",
+     "Rejeitados o projeto e a emenda nº 1. Prejudicada a emenda nº 2. Segundo Turno.",
+     "15/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a27b5473a018a0",
+    "decisao": "Rejeitados o projeto e a emenda nº 1. Prejudicada a emenda nº 2. Segundo Turno.",
+    "data": "15/12/2026"
+   }
+  },
   "416/2025": {
    "autoria": "Ver.(a) Dr. Bruno Pedralva",
    "ementa": "Dispõe sobre o reconhecimento da função de conselheiro(a) de saúde como de relevante interesse público no âmbito do Município de Belo Horizonte e outras providências.",
@@ -2055,6 +2139,27 @@
     "data": "01/10/2026"
    }
   },
+  "426/2025": {
+   "autoria": "Ver.(a) Neném da Farmácia",
+   "ementa": "Autoriza a Política Municipal de Prevenção e Conscientização sobre Câncer Colorretal no Município de Belo Horizonte e dá outras providências.",
+   "decisoes": [
+    [
+     "2c907f769e5062dd019eccf6199c2064",
+     "aprovado em primeiro turno",
+     "15/06/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a2763c94700e95",
+     "aprovado o Substitutivo nº 1. Prejudicado o projeto. Segundo turno",
+     "14/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a2763c94700e95",
+    "decisao": "aprovado o Substitutivo nº 1. Prejudicado o projeto. Segundo turno",
+    "data": "14/12/2026"
+   }
+  },
   "428/2025": {
    "autoria": "Executivo: Mensagem nº 19, de 22/07/2025",
    "ementa": "Altera a Lei nº 11.216, de 4 de fevereiro de 2020, que \"Dispõe sobre a aplicação dos instrumentos de política urbana previstos nos Capítulos II, III e IV do Título II da Lei nº 11.181, de 8 de agosto de 2019, que aprova o Plano Diretor do Município de Belo Horizonte.\".",
@@ -2074,6 +2179,27 @@
     "id": "2c907f76a10b76cd01a1415e022331a8",
     "decisao": "Aprovados: as emendas nºs 4, 5, 8, 9 e 13, o projeto na parte não destacada (art. 2º) e o art. 1º do projeto em votação destacada. Prejudicadas: a Emenda nº 10, a Subemenda nº 1 à Emenda nº 8, e as Emendas nºs 1, 2, 12 e 14. Rejeitadas as Emendas nºs 3, 6, 7, 11 e 15. Segundo Turno",
     "data": "15/10/2026"
+   }
+  },
+  "430/2025": {
+   "autoria": "Ver.(a) Pablo Almeida",
+   "ementa": "Institui o Programa Municipal de Reconhecimento e Valorização das Entidades de Tiro Desportivo no Município de Belo Horizonte e dá outras providências.",
+   "decisoes": [
+    [
+     "2c907f769e168db0019e18aa731e0959",
+     "aprovado em primeiro turno",
+     "11/05/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a23db353026b74",
+     "Aprovado o substitutivo nº 3. Prejudicados o projeto e as demais emendas. Segundo turno",
+     "03/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a23db353026b74",
+    "decisao": "Aprovado o substitutivo nº 3. Prejudicados o projeto e as demais emendas. Segundo turno",
+    "data": "03/12/2026"
    }
   },
   "432/2025": {
@@ -2326,6 +2452,27 @@
     "id": "2c907f769e168db0019e22e228fd230d",
     "decisao": "Aprovado o substitutivo nº 2. Prejudicados o projeto e o substitutivo nº 1. Segundo Turno",
     "data": "13/05/2026"
+   }
+  },
+  "465/2025": {
+   "autoria": "Ver.(a) Pablo Almeida",
+   "ementa": "Institui, no âmbito do Município de Belo Horizonte, a Política Municipal de Prevenção e Enfrentamento à Adultização e Sexualização Infantil, estabelecendo medidas de prevenção, fiscalização, conscientização e penalidades, e dá outras providências.",
+   "decisoes": [
+    [
+     "2c907f769e168db0019e22e0011322f6",
+     "aprovado em primeiro turno",
+     "13/05/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a2767c914d108c",
+     "aprovado o substitutivo nº 4. Prejudicados o projeto e as demais emendas e subemendas. Segundo turno",
+     "14/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a2767c914d108c",
+    "decisao": "aprovado o substitutivo nº 4. Prejudicados o projeto e as demais emendas e subemendas. Segundo turno",
+    "data": "14/12/2026"
    }
   },
   "468/2025": {
@@ -2790,6 +2937,27 @@
     "data": "09/07/2026"
    }
   },
+  "539/2025": {
+   "autoria": "Ver.(a) Dr. Bruno Pedralva",
+   "ementa": "Institui a Política Municipal de Práticas Integrativas e Complementares (PMPICS) no SUS-BH e dá outras providências.",
+   "decisoes": [
+    [
+     "2c907f769f1426cd019f434adf0449f3",
+     "aprovado em primeiro turno",
+     "08/07/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a23da8be476b1d",
+     "aprovado o projeto na parte não destacada. Prejudicados os substitutivos nº 1 e 2. Rejeitados o parágrafo 2º do art. 1º e inciso II do art. 3º do projeto em votação destacada. Segundo turno",
+     "03/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a23da8be476b1d",
+    "decisao": "aprovado o projeto na parte não destacada. Prejudicados os substitutivos nº 1 e 2. Rejeitados o parágrafo 2º do art. 1º e inciso II do art. 3º do projeto em votação destacada. Segundo turno",
+    "data": "03/12/2026"
+   }
+  },
   "540/2025": {
    "autoria": "Ver.(a) Wanderley Porto",
    "ementa": "Extingue as cláusulas de inalienabilidade, impenhorabilidade e reversão ao domínio do Município do imóvel correspondente à Casa dos Padres Seculares - Organização São Pedro.",
@@ -3050,6 +3218,27 @@
     "id": "2c907f76a10b76cd01a1b2885d6a0f00",
     "decisao": "Aprovado o substitutivo nº 4. Prejudicado o projeto e as demais emendas. Segundo Turno",
     "data": "06/11/2026"
+   }
+  },
+  "596/2025": {
+   "autoria": "Ver.(a) Wanderley Porto",
+   "ementa": "Regulamenta a prática da Cinoterapia (Terapia Assistida por Cães) no Município de Belo Horizonte e dá outras providências.",
+   "decisoes": [
+    [
+     "2c907f769f1426cd019f48aad55258b9",
+     "aprovado em primeiro turno",
+     "09/07/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a2429e958173f6",
+     "Aprovado o substitutivo nº 1. Prejudicado o projeto. Segundo turno.",
+     "04/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a2429e958173f6",
+    "decisao": "Aprovado o substitutivo nº 1. Prejudicado o projeto. Segundo turno.",
+    "data": "04/12/2026"
    }
   },
   "602/2025": {
@@ -3545,6 +3734,27 @@
     "data": "13/10/2026"
    }
   },
+  "69/2025": {
+   "autoria": "Ver.(a) Flávia Borja",
+   "ementa": "Dispõe sobre a obrigatoriedade de implantação do ensino e execução do Hino Nacional aos Estudantes das Escolas e Instituições de Ensino, públicas e privadas, no Município de Belo Horizonte.",
+   "decisoes": [
+    [
+     "2c907f769dce5a7c019e091708696abd",
+     "Aprovado o projeto na parte não destacada (artigos 1º e 3º). Rejeitado o artigo 2º do projeto em votação destacada. Primeiro Turno",
+     "08/05/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a261b069d37b77",
+     "aprovado em segundo turno",
+     "10/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a261b069d37b77",
+    "decisao": "aprovado em segundo turno",
+    "data": "10/12/2026"
+   }
+  },
   "692/2026": {
    "autoria": "Executivo: Mensagem nº 2, de 10/02/2026",
    "ementa": "Altera a Lei nº 8.725, de 30 de dezembro de 2003, que \"Dispõe sobre o Imposto sobre Serviços de Qualquer Natureza – ISSQN – e dá outras providências.\".",
@@ -3975,6 +4185,27 @@
     "id": "2c907f76a10b76cd01a1227088921b8f",
     "decisao": "aprovado em segundo turno",
     "data": "09/10/2026"
+   }
+  },
+  "898/2026": {
+   "autoria": "Ver.(a) Edmar Branco",
+   "ementa": "Unifica e torna um único logradouro as ruas 520, 522 e Basílio Ramos Pereira, no Bairro Montes Claros.",
+   "decisoes": [
+    [
+     "2c907f76a1e3a5a801a1e5e964c2069d",
+     "Aprovado o projeto na parte não destacada. Rejeitado o art. 3º do projeto em votação destacada. Primeiro Turno. Concluso em segundo turno.",
+     "16/11/2026"
+    ],
+    [
+     "2c907f76a1e3a5a801a261b3c1917b95",
+     "Aprovado em segundo turno",
+     "10/12/2026"
+    ]
+   ],
+   "segundoTurno": {
+    "id": "2c907f76a1e3a5a801a261b3c1917b95",
+    "decisao": "Aprovado em segundo turno",
+    "data": "10/12/2026"
    }
   },
   "9/2025": {

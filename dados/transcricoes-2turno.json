@@ -3500,6 +3500,249 @@
     "José Ferreira": "Não votou"
    },
    "evento": "PL 371/25"
+  },
+  "414/2025": {
+   "data": "2026-12-15",
+   "reuniao": "108ª Reunião Ordinária",
+   "quorum": "Maioria dos presentes",
+   "resultado": "Rejeitado",
+   "totais": {
+    "Sim": 13,
+    "Não": 23
+   },
+   "transcritoEm": "2026-12-17",
+   "padraoPresente": "Não",
+   "excecoes": {
+    "Cláudio do Mundo Novo": "Sim",
+    "Dra. Michelly Siqueira": "Sim",
+    "Fernanda Pereira Altoé": "Sim",
+    "Flávia Borja": "Sim",
+    "Neném da Farmácia": "Sim",
+    "Pablo Almeida": "Sim",
+    "Professora Marli": "Sim",
+    "Rubão": "Sim",
+    "Sargento Jalyson": "Sim",
+    "Tileléo": "Sim",
+    "Uner Augusto": "Sim",
+    "Vile Santos": "Sim",
+    "Wanderley Porto": "Sim",
+    "Braulio Lara": "Não votou",
+    "Irlan Melo": "Não votou",
+    "Maninho Félix": "Não votou",
+    "Trópia": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 414/25"
+  },
+  "11/2025": {
+   "data": "2026-12-14",
+   "reuniao": "107ª Reunião Ordinária",
+   "quorum": "Maioria dos membros",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 27,
+    "Não": 10,
+    "Abstenção": 2
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Arruda": "Abstenção",
+    "Osvaldo Lopes": "Abstenção",
+    "Dr. Bruno Pedralva": "Não",
+    "Edmar Branco": "Não",
+    "Helton Junior": "Não",
+    "Iza Lourença": "Não",
+    "Juhlia Santos": "Não",
+    "Luiza Dulci": "Não",
+    "Pedro Patrus": "Não",
+    "Pedro Rousseff": "Não",
+    "Professora Nara": "Não",
+    "Wagner Ferreira": "Não",
+    "Dra. Michelly Siqueira": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 11/25"
+  },
+  "426/2025": {
+   "data": "2026-12-14",
+   "reuniao": "107ª Reunião Ordinária",
+   "quorum": "Maioria dos membros",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 38,
+    "Não": 0
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Fernanda Pereira Altoé": "Não votou",
+    "Rubão": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 426/25"
+  },
+  "465/2025": {
+   "data": "2026-12-14",
+   "reuniao": "107ª Reunião Ordinária",
+   "quorum": "Maioria dos membros",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 36,
+    "Não": 0
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Diego Sanches": "Não votou",
+    "Helinho da Farmácia": "Não votou",
+    "Iza Lourença": "Não votou",
+    "Juhlia Santos": "Não votou",
+    "Fernanda Pereira Altoé": "Presidência"
+   },
+   "evento": "PL 465/25"
+  },
+  "69/2025": {
+   "data": "2026-12-10",
+   "reuniao": "105ª Reunião Ordinária",
+   "quorum": "Maioria dos presentes",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 39,
+    "Não": 0,
+    "Abstenção": 1
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Juhlia Santos": "Abstenção",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 69/25"
+  },
+  "898/2026": {
+   "data": "2026-12-10",
+   "reuniao": "105ª Reunião Ordinária",
+   "quorum": "Maioria dos presentes",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 36,
+    "Não": 0
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Diego Sanches": "Não votou",
+    "Maninho Félix": "Não votou",
+    "Rubão": "Não votou",
+    "Wagner Ferreira": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 898/26"
+  },
+  "267/2025": {
+   "data": "2026-12-04",
+   "reuniao": "104ª Reunião Ordinária",
+   "quorum": "Maioria dos membros",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 38,
+    "Não": 0
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Tileléo": "Não votou",
+    "Uner Augusto": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 267/25"
+  },
+  "596/2025": {
+   "data": "2026-12-04",
+   "reuniao": "104ª Reunião Ordinária",
+   "quorum": "Maioria dos membros",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 36,
+    "Não": 0
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Neném da Farmácia": "Não votou",
+    "Tileléo": "Não votou",
+    "Trópia": "Não votou",
+    "Uner Augusto": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 596/25"
+  },
+  "109/2025": {
+   "data": "2026-12-03",
+   "reuniao": "103ª Reunião Ordinária",
+   "quorum": "Maioria dos membros",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 32,
+    "Não": 0,
+    "Abstenção": 4
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Dr. Bruno Pedralva": "Abstenção",
+    "Juhlia Santos": "Abstenção",
+    "Luiza Dulci": "Abstenção",
+    "Pedro Patrus": "Abstenção",
+    "Iza Lourença": "Não votou",
+    "Maninho Félix": "Não votou",
+    "Professora Nara": "Não votou",
+    "Tileléo": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 109/25"
+  },
+  "430/2025": {
+   "data": "2026-12-03",
+   "reuniao": "103ª Reunião Ordinária",
+   "quorum": "Maioria dos presentes",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 26,
+    "Não": 9,
+    "Abstenção": 2
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Arruda": "Abstenção",
+    "Janaina Cardoso": "Abstenção",
+    "Dr. Bruno Pedralva": "Não",
+    "Edmar Branco": "Não",
+    "Helton Junior": "Não",
+    "Iza Lourença": "Não",
+    "Juhlia Santos": "Não",
+    "Luiza Dulci": "Não",
+    "Pedro Patrus": "Não",
+    "Pedro Rousseff": "Não",
+    "Wagner Ferreira": "Não",
+    "Bruno Miranda": "Não votou",
+    "Professora Nara": "Não votou",
+    "Tileléo": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 430/25"
+  },
+  "539/2025": {
+   "data": "2026-12-03",
+   "reuniao": "103ª Reunião Ordinária",
+   "quorum": "Maioria dos presentes",
+   "resultado": "Aprovado",
+   "totais": {
+    "Sim": 36,
+    "Não": 0
+   },
+   "transcritoEm": "2026-12-17",
+   "excecoes": {
+    "Loíde Gonçalves": "Não votou",
+    "Professora Nara": "Não votou",
+    "Tileléo": "Não votou",
+    "Wagner Ferreira": "Não votou",
+    "Professor Juliano Lopes": "Presidência"
+   },
+   "evento": "PL 539/25"
   }
  }
 }
