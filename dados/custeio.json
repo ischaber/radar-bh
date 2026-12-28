@@ -8752,7 +8752,7 @@
    ]
   },
   "2026-11": {
-   "coletadoEm": "2026-11-18T05:01:59.734Z",
+   "coletadoEm": "2026-12-28T12:03:14.274Z",
    "vereadores": [
     {
      "nome": "Arruda",
@@ -8849,6 +8849,25 @@
      ]
     },
     {
+     "nome": "José Ferreira",
+     "cod": "2c907f7675b75b9701764d7d04d008e7",
+     "valor": 33.25,
+     "itens": [
+      [
+       "Material de Escritório",
+       27.04,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       6.21,
+       null,
+       null
+      ]
+     ]
+    },
+    {
      "nome": "Juhlia Santos",
      "cod": "2c907f7693d91ea10193e07d7f4c0124",
      "valor": 60.63,
@@ -8871,6 +8890,37 @@
        230.9,
        "76616",
        "Wagner Mariano Junior.pdf"
+      ]
+     ]
+    },
+    {
+     "nome": "Marilda Portela",
+     "cod": "2c907f7658b6b07901591da7486e056a",
+     "valor": 17.09,
+     "itens": [
+      [
+       "Material de Escritório",
+       6.8,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       2.02,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       2.38,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       5.89,
+       null,
+       null
       ]
      ]
     },
@@ -8940,7 +8990,7 @@
     {
      "nome": "Professora Marli",
      "cod": "2c907f7675b75b9701764ce65b7c08a0",
-     "valor": 46.17,
+     "valor": 158.82,
      "itens": [
       [
        "Material de Escritório",
@@ -8950,13 +9000,13 @@
       ],
       [
        "Material de Escritório",
-       19.69,
+       71.71,
        null,
        null
       ],
       [
        "Material de Escritório",
-       20,
+       80.63,
        null,
        null
       ]
@@ -8976,6 +9026,404 @@
       [
        "Material de Escritório",
        15.85,
+       null,
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-12": {
+   "coletadoEm": "2026-12-28T12:03:01.721Z",
+   "vereadores": [
+    {
+     "nome": "Arruda",
+     "cod": "2c907f7693d91ea10193e040a0be010d",
+     "valor": 854.09,
+     "itens": [
+      [
+       "Material de Escritório",
+       1,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       22.03,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       626.3,
+       null,
+       null
+      ],
+      [
+       "Material Gráfico",
+       92.65,
+       null,
+       null
+      ],
+      [
+       "Serviços Postais",
+       112.11,
+       "76857",
+       "2668524 - Fatura - Enedino Jose de Arruda.pdf"
+      ]
+     ]
+    },
+    {
+     "nome": "Bruno Miranda",
+     "cod": "2c907f761de31dc1011e895120dc0853",
+     "valor": 380.55,
+     "itens": [
+      [
+       "Material de Escritório",
+       9.84,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       2,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       72.68,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       31.7,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       264.33,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Cleiton Xavier",
+     "cod": "2c907f768190b8c60181b9b20c450398",
+     "valor": 55.86,
+     "itens": [
+      [
+       "Material de Escritório",
+       55.86,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Diego Sanches",
+     "cod": "2c907f7693d91ea10193e051eed60112",
+     "valor": 46.36,
+     "itens": [
+      [
+       "Material de Escritório",
+       15.3,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       3.18,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       17.25,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       10.63,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Dr. Bruno Pedralva",
+     "cod": "2c907f7685b0cbed0185e921da4501d4",
+     "valor": 379.2,
+     "itens": [
+      [
+       "Material de Escritório",
+       379.2,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Dra. Michelly Siqueira",
+     "cod": "2c907f7693d91ea10193e05876d80114",
+     "valor": 446.14,
+     "itens": [
+      [
+       "Material de Escritório",
+       9.24,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       404.2,
+       null,
+       null
+      ],
+      [
+       "Material Gráfico",
+       32.7,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "José Ferreira",
+     "cod": "2c907f7675b75b9701764d7d04d008e7",
+     "valor": 479.2,
+     "itens": [
+      [
+       "Material de Escritório",
+       479.2,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Juninho Los Hermanos",
+     "cod": "2c907f763ba9b074013bb8d902cb0171",
+     "valor": 594.11,
+     "itens": [
+      [
+       "Material de Escritório",
+       121.26,
+       null,
+       null
+      ],
+      [
+       "Serviços Postais",
+       472.85,
+       "76858",
+       "2670662 - Fatura - Wagner Mariano Junior.pdf"
+      ]
+     ]
+    },
+    {
+     "nome": "Maninho Félix",
+     "cod": "2c907f7668a3f8d90168a418c060000d",
+     "valor": 197.03,
+     "itens": [
+      [
+       "Material de Escritório",
+       35.19,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       18.54,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       143.3,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Neném da Farmácia",
+     "cod": "2c907f7693d91ea10193e088eed6012c",
+     "valor": 107.34,
+     "itens": [
+      [
+       "Material de Escritório",
+       5.1,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       3.24,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       38.37,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       60.63,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Osvaldo Lopes",
+     "cod": "2c907f7658b6b07901591e185189059e",
+     "valor": 877.52,
+     "itens": [
+      [
+       "Material de Escritório",
+       19.89,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       7.92,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       2.02,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       232.12,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       522.92,
+       null,
+       null
+      ],
+      [
+       "Material Gráfico",
+       92.65,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Professor Juliano Lopes",
+     "cod": "2c907f763ba9b074013bb8736b23014e",
+     "valor": 1537.37,
+     "itens": [
+      [
+       "Material de Escritório",
+       429.2,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       65.8,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       2.34,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       24.48,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       315.59,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       699.96,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Sargento Jalyson",
+     "cod": "2c907f7693d91ea10193e09d5d870134",
+     "valor": 71.12,
+     "itens": [
+      [
+       "Material de Escritório",
+       6.8,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       32.06,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       10.46,
+       null,
+       null
+      ],
+      [
+       "Material Gráfico",
+       21.8,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Tileléo",
+     "cod": "2c907f7693d91ea10193e0a9938b013a",
+     "valor": 12.15,
+     "itens": [
+      [
+       "Material de Escritório",
+       12.15,
+       null,
+       null
+      ]
+     ]
+    },
+    {
+     "nome": "Uner Augusto",
+     "cod": "2c907f7685b0cbed01860758e931031f",
+     "valor": 84.44,
+     "itens": [
+      [
+       "Material de Escritório",
+       3.6,
+       null,
+       null
+      ],
+      [
+       "Material de Escritório",
+       80.84,
        null,
        null
       ]
